@@ -1551,4 +1551,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0563-binary-tree-tilt) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
