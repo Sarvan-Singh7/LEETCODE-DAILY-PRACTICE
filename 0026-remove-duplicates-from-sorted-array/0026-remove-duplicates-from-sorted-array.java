@@ -5,7 +5,7 @@ class Solution {
         for(int i=0;i<n;i++){
             
             if(nums[j] != nums[i]){
-                j++;
+                j++;    /////////////pehle increment j by 1 and then do the respective work;
                 nums[j] = nums[i];
             }
         }
