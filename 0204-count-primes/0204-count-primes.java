@@ -1,12 +1,12 @@
 class Solution {
     
-    public int countPrimes(int n) {
+    public int countPrimes(int n) { ////(TC): \(O(n log log n)\)
         int count =0;
         boolean primes[] = new boolean[n];
         Arrays.fill(primes, true);
         for(int i=2; i<Math.sqrt(n);i++){
             if(primes[i]){
-                for(int j= i*i; j<n; j+=i){
+                for(int j= i*i; j<n; j+=i){///logN loop  as increasing with i
                     primes[j] = false;
                 }
             }
@@ -19,6 +19,10 @@ class Solution {
         return count;
     }
 }
+
+
+
+
 
 
 // class Solution {   //Brute  so not work
