@@ -62,7 +62,7 @@ class Solution {
         Arrays.fill(Hash, -1);
         for(int right =0;right <s.length();right++){
             char ch = s.charAt(right);
-            Hash[ch - 'a'] = right;  //storing index of any charater to ahsh array
+            Hash[ch - 'a'] = right;  //storing index of any charater to hash array
             if(Hash[0] != -1 && Hash[1] != -1 && Hash[2] != -1){
                 int mini = Math.min(Hash[0], Math.min(Hash[1], Hash[2]));
                 count = count+ (mini -0 +1 );
