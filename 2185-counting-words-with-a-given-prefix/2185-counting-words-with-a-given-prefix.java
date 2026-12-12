@@ -36,10 +36,10 @@ class TrieNode{
     public void add(char ch){
         trieNode[ch-'a'] = new TrieNode();
     }
-    public int getCount(){
+    public int getCount(){////extra function as here not need of wordEnd T/F
         return count;
     }
-    public void incrementCount(){
+    public void incrementCount(){//////extra function created
         count++;
     }
 }
@@ -57,7 +57,7 @@ class Solution {
                     temp.add(ch);
                 }
                 temp = temp.getChar(ch);
-                temp.incrementCount();
+                temp.incrementCount();///as jaise jaise aage badho so count increase karte jao
             }
         }
         ////now all word inserted so now just iterate on prefix and find count till it matched
@@ -68,7 +68,7 @@ class Solution {
             }
             temp = temp.getChar(ch);
         }
-        return temp.getCount();
+        return temp.getCount();///now jab prefix String puri iterate ho gyi then we will get count on that node as real Strings it can give
         
     }
 }
