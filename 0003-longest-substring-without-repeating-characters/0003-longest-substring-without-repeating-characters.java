@@ -89,11 +89,9 @@ class Solution {
                 left++;
             }
         }
-      return maxi;  
+        return maxi;  
     }
 }
-
-
 
 
 
