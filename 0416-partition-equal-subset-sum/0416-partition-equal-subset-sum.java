@@ -30,10 +30,10 @@
 
 class Solution {    
     public static Boolean Helper(int[] nums, int target, int index, boolean dp[][]){
-        for(int i=0; i<nums.length;i++){
+        for(int i=0; i<nums.length;i++){  // first base case when target equals 0
             dp[i][0] = true;
         }
-        dp[0][nums[0]] = true;
+        dp[0][nums[0]] = true;   //second base case
         for(int i=1;i<nums.length;i++){
             for(int j=1;j<=target;j++){  //its less than equal to
                 Boolean notPick = dp[i-1][j];
