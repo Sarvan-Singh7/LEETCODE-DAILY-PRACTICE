@@ -1,4 +1,5 @@
 class Solution {
+    
     public int f(String s1, String s2, int m, int n, int arr[][]){
         for(int i=1;i<=m;i++){
             for(int j=1;j<=n;j++){
@@ -11,12 +12,13 @@ class Solution {
         }
         return arr[m][n];
     }
+
     public String shortestCommonSupersequence(String str1, String str2) {
         int m = str1.length();
         int n = str2.length();
         int arr[][] = new int[m +1][n + 1];
-        int ansLCS = f(str1, str2, m, n, arr);
-        int len = m + n - ansLCS;
+        int ansLCS = f(str1, str2   , m, n, arr);
+        
         StringBuilder sb = new StringBuilder();
         
         while(m>0 && n>0){
