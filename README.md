@@ -841,6 +841,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0343-integer-break) |
 | [0368-largest-divisible-subset](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0368-largest-divisible-subset) |
@@ -1225,6 +1226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/0319-bulb-switcher) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/Sarvan-Singh7/LEETCODE-DAILY-PRACTICE/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 ## Combinatorics
 |  |
