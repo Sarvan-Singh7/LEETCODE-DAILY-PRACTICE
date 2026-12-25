@@ -7,6 +7,7 @@ class Solution {
         }
         return true;
     }
+    
     public String longestPalindrome(String s) {
         int start = 0, end = s.length() -1;
         StringBuilder sb = new StringBuilder();
